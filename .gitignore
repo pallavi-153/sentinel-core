@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/
+.DS_Store
+Thumbs.db
+*.log
+# Runtime data
+real_system_files/
+sentinel_logs.json
+twin_state.json
